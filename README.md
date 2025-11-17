@@ -1,32 +1,9 @@
 components:
 ThemeView.tsx
 ThemeText.tsx
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+ThemeButton.tsx
+ThemeCard.tsx
+ThemeInput.tsx
 
 # Welcome to your Expo app 👋
 

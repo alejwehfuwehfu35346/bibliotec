@@ -45,7 +45,9 @@ export default function AllBooksScreen() {
         Mi Biblioteca
       </Text>
 
-      {/* Formulario para agregar libros */}
+
+
+
       <View className={`p-4 border rounded-lg mb-4 ${borderColor}`}>
         <Text className={`text-lg font-bold mb-2 ${textColor}`}>Agregar Libro</Text>
         <TextInput
@@ -70,7 +72,9 @@ export default function AllBooksScreen() {
         </Pressable>
       </View>
 
-      {/* Lista de libros */}
+
+
+
       <Text className={`text-lg font-bold mb-2 ${textColor}`}>
         Libros ({books.length})
       </Text>
